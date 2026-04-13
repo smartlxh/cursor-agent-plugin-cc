@@ -1,0 +1,8 @@
+---
+description: Show the final output for a finished Cursor Agent job
+argument-hint: '[job-id]'
+disable-model-invocation: true
+allowed-tools: Bash(node:*)
+---
+
+!`node "${CLAUDE_PLUGIN_ROOT}/scripts/cursor-companion.mjs" result "$ARGUMENTS"`

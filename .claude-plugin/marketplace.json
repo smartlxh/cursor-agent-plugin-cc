@@ -1,0 +1,21 @@
+{
+  "name": "cursor-agent",
+  "owner": {
+    "name": "Community"
+  },
+  "metadata": {
+    "description": "Cursor Agent plugin for Claude Code — delegate tasks and run code reviews via Cursor.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cursor-agent",
+      "description": "Use Cursor Agent from Claude Code to review code or delegate tasks.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Community"
+      },
+      "source": "./plugins/cursor-agent"
+    }
+  ]
+}
