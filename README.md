@@ -1,5 +1,7 @@
 # Cursor Agent plugin for Claude Code
 
+> This project is inspired by and based on [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc), adapted to integrate Cursor Agent into the Claude Code workflow.
+
 Use Cursor Agent from inside Claude Code to delegate tasks or run code reviews.
 
 This plugin is for Claude Code users who want to leverage Cursor Agent's capabilities from the workflow they already have.
@@ -17,10 +19,16 @@ This plugin is for Claude Code users who want to leverage Cursor Agent's capabil
 
 ## Install
 
-Install the plugin from a local path in Claude Code:
+Add the marketplace in Claude Code:
 
 ```bash
-/plugin install --path /path/to/cursor-agent-plugin-cc/plugins/cursor-agent
+/plugin marketplace add smartlxh/cursor-agent-plugin-cc
+```
+
+Install the plugin:
+
+```bash
+/plugin install cursor-agent@cursor-agent
 ```
 
 Reload plugins:
@@ -34,6 +42,16 @@ Then run:
 ```bash
 /cursor-agent:setup
 ```
+
+<details>
+<summary>Alternative: install from a local path</summary>
+
+```bash
+/plugin install --path /path/to/cursor-agent-plugin-cc/plugins/cursor-agent
+/reload-plugins
+```
+
+</details>
 
 `/cursor-agent:setup` will tell you whether Cursor Agent is ready. If the CLI is missing, it can offer to install it for you.
 
@@ -202,3 +220,7 @@ Yes. The plugin uses the same Cursor Agent CLI you would use directly, including
 ### Can I hand off to Cursor Cloud Agent?
 
 Yes. Use `--cloud` with `/cursor-agent:task` to push the task to a Cursor Cloud Agent.
+
+## Acknowledgements
+
+This project is based on [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc). The original project integrates OpenAI Codex into Claude Code; this fork replaces Codex with [Cursor Agent CLI](https://cursor.com/docs/cli/overview) while preserving the plugin architecture, job tracking, and command structure.
